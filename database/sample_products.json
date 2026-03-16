@@ -1,0 +1,50 @@
+[
+  {
+    "product_id": "1",
+    "name": "Wireless Bluetooth Headphones",
+    "price": 49.99,
+    "description": "Comfortable over-ear wireless headphones with 20-hour battery life. Clear sound and built-in microphone for calls.",
+    "image_url": "https://via.placeholder.com/400x300/4a90d9/ffffff?text=Headphones",
+    "category": "Electronics"
+  },
+  {
+    "product_id": "2",
+    "name": "Classic Leather Wallet",
+    "price": 29.99,
+    "description": "Genuine leather bifold wallet with multiple card slots and a bill compartment. Slim design fits in your pocket.",
+    "image_url": "https://via.placeholder.com/400x300/2e7d32/ffffff?text=Wallet",
+    "category": "Accessories"
+  },
+  {
+    "product_id": "3",
+    "name": "Stainless Steel Water Bottle",
+    "price": 24.99,
+    "description": "Insulated 500ml bottle keeps drinks cold for 24 hours or hot for 12. BPA-free and leak-proof.",
+    "image_url": "https://via.placeholder.com/400x300/1565c0/ffffff?text=Bottle",
+    "category": "Lifestyle"
+  },
+  {
+    "product_id": "4",
+    "name": "Mechanical Keyboard",
+    "price": 89.99,
+    "description": "RGB backlit mechanical keyboard with Cherry MX switches. Perfect for typing and gaming.",
+    "image_url": "https://via.placeholder.com/400x300/37474f/ffffff?text=Keyboard",
+    "category": "Electronics"
+  },
+  {
+    "product_id": "5",
+    "name": "Cotton T-Shirt",
+    "price": 19.99,
+    "description": "Soft 100% cotton t-shirt. Available in multiple colors. Machine washable.",
+    "image_url": "https://via.placeholder.com/400x300/ef6c00/ffffff?text=T-Shirt",
+    "category": "Clothing"
+  },
+  {
+    "product_id": "6",
+    "name": "Portable Phone Charger",
+    "price": 34.99,
+    "description": "10000mAh power bank with fast charging. Two USB ports and compact design.",
+    "image_url": "https://via.placeholder.com/400x300/7b1fa2/ffffff?text=Charger",
+    "category": "Electronics"
+  }
+]
